@@ -1,0 +1,42 @@
+/* footer styles */
+
+.footer-section {
+    background: var(--white-color);
+    padding: 20px 0;
+}
+
+.footer-section .section-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-section :where(.copyright-text, .social-link, .policy-link) {
+    text-align: center;
+    color: var(--black-color);
+    font-size: var(--small-font-size);
+}
+
+.footer-section .social-link-list {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-section .social-link-list .social-link {
+    /* color: var(--white-color); */
+    font-size: var(--large-font-size);
+    /* color: var(--black-color); */
+    transition: 0.3s ease;
+}
+
+.footer-section .social-link-list .social-link:hover,
+.footer-section .policy-text .policy-link:hover {
+    color: var(--secondary-color);
+}
+
+.footer-section .policy-text .separator {
+    margin: 0 5px;
+    color: var(--black-color);
+    font-size: var(--small-font-size);
+    transition: 0.3s ease;
+}

@@ -1,0 +1,129 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Miniver&family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Style pour tout le site */
+
+:root {
+    /* colors */
+    --white-color: #ffffff;
+    --black-color: #252525;
+    --primary-color: #3b141c;
+    --secondary-color: #f3961c;
+    --light-pink-color: #faf4f5;
+    --medium-gray-color: #cccccc;
+
+    /* font-size */
+    --small-font-size: 0.9rem;
+    --medium-font-size: 1rem;
+    --large-font-size: 1.12rem;
+    --extra-large-font-size: 1.5rem;
+    --big-font-size: 2rem;
+    --title-font-size: 2.3rem;
+
+    /* font-weight */
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semi-bold: 600;
+    --font-weight-bold: 700;
+
+    /* Border radius */
+    --border-radius-s: 8px;
+    --border-radius-m: 30px;
+    --border-radius-circle: 50%;
+
+    /* Site max width */
+    --site-max-width: 1300px;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    background: none;
+}
+
+img {
+    width: 100%;
+}
+
+.section-content {
+    max-width: var(--site-max-width);
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.section-title{
+    text-align: center;
+    padding: 60px 0 100px;
+    text-transform: uppercase;
+    font-size: var(--big-font-size);
+}
+
+.section-title::after{
+    content: "";
+    width: 80px;
+    height: 5px;
+    display: block;
+    margin: 10px auto;
+    border-radius: var(--border-radius-s);
+    background: var(--secondary-color);
+}
+
+/* Style pour l'en-tête */
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 5;
+    background: var(--primary-color);
+}
+
+header .navBar {
+    max-width: var(--site-max-width);
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navBar .nav-logo .logo-text {
+    color: var(--white-color);
+    font-size: var(--big-font-size);
+    font-weight: var(--font-weight-semi-bold);
+}
+
+.navBar .nav-menu .nav-link {
+    padding: 10px 18px;
+    font-size: var(--medium-font-size);
+    color: var(--white-color);
+    /* background: var(--secondary-color); */
+    border-radius: var(--border-radius-m);
+    transition: 0.3s ease;
+}
+
+.navBar .nav-menu {
+    display: flex;
+    gap: 2rem;
+}
+
+.navBar .nav-menu .nav-link:hover {
+    background: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.navBar :where(#menu-close-button, #menu-open-button) {
+    display: none;
+    /* font-size: var(--big-font-size); */
+}
